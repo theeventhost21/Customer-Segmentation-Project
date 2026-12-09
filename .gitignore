@@ -1,0 +1,8 @@
+_pycache_/
+.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.csv
+.xlsx
